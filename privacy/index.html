@@ -27,11 +27,11 @@
       </nav>
       <article id="ru" lang="ru">
 <h1>Политика конфиденциальности ZaPlani</h1>
-<p><em>Обновлено 18 ноября 2026 года. English version below.</em></p>
+<p><em>Обновлено 15 декабря 2026 года. English version below.</em></p>
 <p><strong>Коротко</strong></p>
 <ul>
 <li>План, настройки и ключи хранятся на вашем устройстве. Аккаунтов нет.</li>
-<li>Текст фраз уходит в ИИ только после вашего разрешения и только в ту модель, которую вы выбрали.</li>
+<li>Отправка в ИИ требует разрешения. Модель выбирается в общих настройках. Для разбора финансовых заметок нужно отдельное согласие для каждого сервиса.</li>
 <li>Сервер ZaPlani не сохраняет ваши фразы и планы. Он считает число запросов по случайному номеру устройства, из которого нельзя узнать, кто вы.</li>
 <li>Рекламы и аналитики нет, данные не продаются.</li>
 </ul>
@@ -49,8 +49,11 @@
 </ul>
 <p>Если разрешить доступ к календарю, ZaPlani создаёт на телефоне отдельный календарь «ZaPlani» и пишет только в него. Другие ваши календари приложение не читает. Напоминания ставятся на самом телефоне и никуда не отправляются.</p>
 <p>В веб-версии план хранится в браузере на этом адресе. Если очистить данные сайта, план пропадёт, поэтому иногда сохраняйте его в файл.</p>
+<p>В веб-версии на iPhone уведомления включаются отдельно для каждой установки. Для доставки сервер ZaPlani в Cloud.ru получает подписку Web Push, случайные идентификаторы, номер версии расписания и время отправки. Через службу уведомлений Apple передаётся зашифрованный случайный идентификатор. Названия, заметки и сам план в этих запросах отсутствуют. iPhone берёт название дела из локального плана для показа в уведомлении. Название может быть видно на экране блокировки. Подписка не входит в копию плана. После подтверждённого отключения в «Настройки» → «Напоминания» сервер удаляет подписку и очередь. Для защиты от запоздалых запросов остаётся техническая отметка. Сервер очищает неактивные записи через 90 дней.</p>
+<p>В «Финансах» заметки, покупки, категории и ручные курсы хранятся на устройстве. Диктовка следует настройкам речи. При выборе Groq или GigaChat запись отправляется выбранному сервису с вашего разрешения. В режиме устройства сначала используется локальное распознавание. В веб-версии, если локальный режим недоступен, можно отдельно разрешить диктовку браузера. Браузер может передать звук своему сервису распознавания. Разрешение сохраняется в этом браузере до отзыва в разделе «Данные и ИИ» или очистки данных сайта. ZaPlani не сохраняет аудио и не передаёт финансовые заметки в чат или журнал ИИ. При сохранении заметка остаётся на устройстве. Если разрешить разбор для выбранного сервиса и запустить его, тексты и суммы не более чем 25 новых заметок, а также названия ваших категорий и подкатегорий передаются модели из общих настроек. В бесплатном режиме ZaPlani запрос идёт через сервер ZaPlani в Cloud.ru с идентификатором устройства или кодом доступа и расходует не больше одной фразы из общего лимита. Количество заметок видно до отправки. Для оставшихся нужен отдельный запуск. План и история расходов в запрос не входят. Можно выбрать разбор на устройстве или отозвать разрешение в разделе «Данные и ИИ». Графики рассчитываются на устройстве. Для анализа с ИИ каждый раз нужно разовое разрешение. Выбранной модели передаются только доли и изменения трат в процентах по основным категориям с их стандартными названиями. Пользовательские названия заменяются общей меткой. Точные суммы, даты и тексты покупок не передаются. В режиме ZaPlani анализ использует одну фразу из общего лимита. Для пересчёта загружается общая таблица курсов на дату с www.cbr.ru, в браузере через www.cbr-xml-daily.ru. Сервис видит дату запроса и сетевой адрес. Тексты, суммы и выбранные валютные пары в запрос не входят.</p>
+<p>Автокопии плана в ZaPlani не содержат финансов. Операционная система может создавать свои копии данных приложения по настройкам устройства. Если вы включаете финансы в ручной перенос, они попадают в файл без пароля. Любой, у кого есть этот файл, сможет их прочитать. После удаления заметки остаётся отметка с идентификатором и временем удаления для защиты от случайного восстановления. Удаляйте ранее сохранённые файлы отдельно.</p>
 <h2>3. Что уходит в сервисы ИИ</h2>
-<p>Когда вы разбираете фразу, спрашиваете чат, просите обзор недели или бриф дня, в выбранную в Настройки → Модель службу уходит:</p>
+<p>Когда в планировщике вы разбираете фразу, спрашиваете чат, просите обзор недели или бриф дня, в выбранную в Настройки → Модель службу уходит:</p>
 <ul>
 <li>ваша фраза или вопрос;</li>
 <li>названия и даты пунктов плана, которые нужны для ответа;</li>
@@ -58,7 +61,7 @@
 <li>запись голоса, если речь распознаёт облачный сервис.</li>
 </ul>
 <p>Перед первой отправкой в каждый сервис ZaPlani спрашивает разрешение. Отозвать его можно в Настройки → Данные и ИИ: после этого приложение снова спросит перед отправкой.</p>
-<p>Сервисы (Groq, GigaChat, Requesty, DeepSeek, OpenRouter, Anthropic, OpenAI или ваш собственный сервер) обрабатывают данные по своим правилам, с которыми вы соглашаетесь, подключая свой ключ. С Ollama на вашем компьютере и в Демо ничего не уходит в интернет.</p>
+<p>Сервисы (Groq, GigaChat, Requesty, DeepSeek, OpenRouter, Anthropic, OpenAI или ваш собственный сервер) обрабатывают данные по своим правилам, с которыми вы соглашаетесь, подключая свой ключ. С Ollama на вашем компьютере и в Демо фразы планировщика остаются на устройстве.</p>
 <h2>4. Режим «ZaPlani · бесплатно» и наш сервер</h2>
 <p>В этом режиме фразы идут через сервер ZaPlani в облаке Cloud.ru (Россия) в модель Cloud.ru Foundation Models.</p>
 <p><strong>Чего сервер не делает.</strong> Он не записывает в хранилище ваши фразы, ответы модели и план: они проходят сквозь него и забываются. В технический журнал контейнера попадают только фиксированные события и HTTP-коды, без содержимого запросов, ответов и текстов ошибок модели. При обрыве связи ответ восстановить нельзя: сервер его не хранит.</p>
@@ -111,7 +114,7 @@
 <li>отозвать согласие на отправку в сервис: Настройки → Данные и ИИ;</li>
 <li>удалить всё вместе с ключами: удалить приложение; в браузере очистить данные сайта.</li>
 </ul>
-<p>На сервере нет имён и текстов, а хеши необратимы, поэтому найти «записи конкретного человека» мы не можем. Если не хотите, чтобы вас учитывал даже такой счётчик, не используйте режим «ZaPlani · бесплатно»: выберите другую модель, Ollama или Демо, тогда на наш сервер ничего не уходит.</p>
+<p>На сервере нет имён и текстов, а хеши необратимы, поэтому найти «записи конкретного человека» мы не можем. Если не хотите, чтобы вас учитывал даже такой счётчик, не используйте режим «ZaPlani · бесплатно»: выберите другую модель, Ollama или Демо, а в «Финансах» выберите разбор на устройстве.</p>
 <p>По закону вы можете запросить сведения о данных, потребовать исправить или удалить их, отозвать согласие и пожаловаться в Роскомнадзор (rkn.gov.ru) или в надзорный орган вашей страны. Отвечаем на письма в срок, установленный законом.</p>
 <h2>11. Безопасность</h2>
 <p>Запросы к серверу идут по HTTPS. Ключи хранятся в защищённом хранилище устройства, адреса и номера на сервере хешируются, сводка закрыта секретным кодом. Полной защиты не бывает: не вносите в план то, что не стоит доверять никакому приложению (пароли, номера карт).</p>
@@ -125,11 +128,11 @@
       <hr />
       <article id="en" lang="en">
 <h1>ZaPlani Privacy Policy</h1>
-<p><em>Updated November 18, 2026.</em></p>
+<p><em>Updated December 15, 2026.</em></p>
 <p><strong>In short</strong></p>
 <ul>
 <li>Your plan, settings and keys stay on your device. There are no accounts.</li>
-<li>Your phrases go to an AI model only after you allow it, and only to the model you picked.</li>
+<li>AI requests require permission. The planner and Finance share your model settings. Finance asks separately for each service before sending notes.</li>
 <li>The ZaPlani server does not keep your phrases or plans. It counts requests per random device number that cannot tell who you are.</li>
 <li>No ads, no analytics, no selling of data.</li>
 </ul>
@@ -147,8 +150,11 @@
 </ul>
 <p>If you allow calendar access, ZaPlani creates a separate «ZaPlani» calendar on the phone and writes only there. The app does not read your other calendars. Reminders are scheduled on the phone itself and are not sent anywhere.</p>
 <p>On the web the plan lives in the browser at that address. If you clear the site's data, the plan is gone, so save it to a file from time to time.</p>
+<p>Web notifications on iPhone are opt-in for each installation. For delivery, the ZaPlani server on Cloud.ru receives a Web Push subscription, random identifiers, a schedule version and delivery times. Apple’s push service carries an encrypted random identifier. These requests exclude titles, notes and the plan. Your iPhone looks up the task title in the local plan to display it in the notification. The title may appear on the Lock Screen. Plan backups exclude the subscription. Once the server confirms deactivation in Settings → Reminders it removes the subscription and queue, keeping a marker to prevent delayed updates. Inactive records are cleared after 90 days.</p>
+<p>Finance stores notes, purchases, categories and manual rates on your device. Dictation follows your speech settings. If you choose Groq or GigaChat, your recording goes to that service with your permission. Device mode tries local recognition first. On the web, if on-device recognition is unavailable, you can separately allow browser dictation. Your browser may send audio to its speech service. Permission is saved in this browser until you revoke it in Data and AI or clear site data. ZaPlani does not save audio or send financial notes to chat or the AI log. Saving a note is local. When you authorize the selected service and start processing, up to 25 new notes including amounts, plus your category and subcategory names, go to the model selected in Settings. In free ZaPlani mode the request goes through ZaPlani to Cloud.ru using the device ID or access code and consumes at most one shared phrase. The app shows the count before sending. Start another run manually for the remaining notes. The request excludes your plan and expense history. You can choose on-device processing or revoke permission in Data and AI. Charts are computed locally. Each AI analysis needs one-time permission. Only percentage shares and changes for top categories with standard labels go to the selected model. Custom names use a generic label. Exact amounts, dates and purchase text stay on the device. Each analysis in free ZaPlani mode uses one shared phrase. For currency conversion the app requests a full table for a date from www.cbr.ru, or www.cbr-xml-daily.ru on the web. The service sees the requested date and network address. Requests contain no notes, amounts or selected currency pairs.</p>
+<p>Automatic plan copies exclude finances. The operating system may back up app data according to your device settings. If you include finances in a manual transfer, anyone with the file can read them without a password. Deleting a note retains a marker with its identifier and deletion time to prevent accidental restoration. Delete earlier exported copies separately.</p>
 <h2>3. What goes to AI services</h2>
-<p>When you parse a phrase, ask the chat, or request a weekly review or a daily brief, the service picked in Settings → Model gets:</p>
+<p>When you parse a planner phrase, ask the chat, or request a weekly review or a daily brief, the service picked in Settings → Model gets:</p>
 <ul>
 <li>your phrase or question;</li>
 <li>the titles and dates of the plan items needed for the answer;</li>
@@ -156,7 +162,7 @@
 <li>the voice recording, if a cloud service recognizes speech.</li>
 </ul>
 <p>ZaPlani asks before the first request to each service. You can take the permission back in Settings → Data and AI, and the app will ask again before sending.</p>
-<p>The services (Groq, GigaChat, Requesty, DeepSeek, OpenRouter, Anthropic, OpenAI or your own server) handle the data under their own terms, which you accept by connecting your key. With Ollama on your computer and in Demo nothing goes to the internet.</p>
+<p>The services (Groq, GigaChat, Requesty, DeepSeek, OpenRouter, Anthropic, OpenAI or your own server) handle the data under their own terms, which you accept by connecting your key. With Ollama on your computer and in Demo planner phrases stay on your device.</p>
 <h2>4. The «ZaPlani · free» mode and our server</h2>
 <p>In this mode phrases go through the ZaPlani server in the Cloud.ru cloud (Russia) to the Cloud.ru Foundation Models model.</p>
 <p><strong>What the server does not do.</strong> It does not write your phrases, the model's answers or your plan to storage: they pass through and are forgotten. The container log receives only fixed event names and HTTP status codes, without request or response contents or model error texts. An answer lost when the connection breaks cannot be recovered: the server does not retain it.</p>
@@ -209,7 +215,7 @@
 <li>take back permission to send to a service: Settings → Data and AI;</li>
 <li>delete everything with the keys: delete the app; in the browser clear the site's data.</li>
 </ul>
-<p>The server holds no names and no texts, and hashes cannot be reversed, so we cannot look up «a particular person's records». If you want even such a counter to leave you out, do not use the «ZaPlani · free» mode: pick another model, Ollama or Demo, and nothing goes to our server.</p>
+<p>The server holds no names and no texts, and hashes cannot be reversed, so we cannot look up «a particular person's records». If you want even such a counter to leave you out, do not use the «ZaPlani · free» mode: pick another model, Ollama or Demo, and choose on-device processing in Finance.</p>
 <p>By law you can ask what data is held, have it corrected or deleted, withdraw consent and complain to Roskomnadzor (rkn.gov.ru) or to the supervisory authority of your country. We answer letters within the time the law sets.</p>
 <h2>11. Security</h2>
 <p>Requests to the server go over HTTPS. Keys are kept in the device's secure storage, addresses and numbers are hashed on the server, and the summary is behind a secret code. Nothing is fully secure: do not put into a plan what you would not trust to any app (passwords, card numbers).</p>
